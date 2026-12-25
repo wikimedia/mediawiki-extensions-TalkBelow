@@ -1,14 +1,17 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"talkbelow-desc": "مواد دے ہیٹھاں ڳالھ مہاڑ ورقہ ݙکھاؤ",
 	"talkbelow-reply": "جواب",
 	"talkbelow-cancel": "منسوخ",
 	"talkbelow-new-topic": "نواں عنوان",
 	"talkbelow-title": "عنوان",
 	"talkbelow-comment": "تبصرہ",
 	"talkbelow-publish": "شائع کرو",
-	"talkbelow-summary": "جواب"
+	"talkbelow-summary": "جواب",
+	"talkbelow-error": "کجھ غلط تھی ڳیا! $1"
 }
